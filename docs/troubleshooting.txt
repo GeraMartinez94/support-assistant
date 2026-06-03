@@ -1,0 +1,15 @@
+Problemas de conectividad 
+Si no puede acceder al dashboard: 
+1. Verificar conexion a internet 
+2. Conectarse a la VPN corporativa 
+3. Limpiar DNS: ipconfig /flushdns 
+4. Usar navegador en modo incognito 
+ 
+Si el sistema esta lento: 
+1. Verificar metricas en Grafana: http://monitoring.empresa.com 
+2. Limpiar cache Redis: redis-cli FLUSHALL 
+ 
+Contacto de soporte: 
+Slack: #soporte-tecnico 
+Email: soporte@empresa.com 
+Urgente: +54 11 0000-0000 
